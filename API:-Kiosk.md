@@ -12,5 +12,5 @@ Fields: id (int), user (User id); product (Product id); position (Int)
 ### Transaction:
 Fields: id (int); user (User id); product (Product id); time (DateTime); success (Boolean)
 * `api/kiosk/transaction/`: (get) list all transactions, (post) create new transaction
-* `api/kiosk/transaction/<id>/`: (get) get specific transaction, (put) update specific transaction 
+* `api/kiosk/transaction/<id>/`: (get) get specific transaction, (put) update specific transaction   
 To create a new transaction a post request has to be send to `api/kiosk/transaction/` containing the user id and the id of the product he is supposed to buy. The fields id, time and the success of the transaction will be filled in automatically
